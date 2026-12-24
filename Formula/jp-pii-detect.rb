@@ -13,23 +13,23 @@ class JpPiiDetect < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/baneido/jp-pii-detector/releases/download/v0.10.0/jp-pii-detect_darwin_arm64.tar.gz"
-      sha256 "988c9b32255655a4952b6525d37d358cfb80e6a9a7041ad4a8a7d9ce2b0bddba"
+      url "https://github.com/baneido/jp-pii-detector/releases/download/v0.10.1/jp-pii-detect_darwin_arm64.tar.gz"
+      sha256 "f6889f7442732c885c4a5a2e602e98446040ab2b93ba6e436a07695993b83b30"
     end
     on_intel do
-      url "https://github.com/baneido/jp-pii-detector/releases/download/v0.10.0/jp-pii-detect_darwin_amd64.tar.gz"
-      sha256 "07052b0a1539df61b7af35ec9fbe3849afa67e4a51d85c00ba29e0e0a23789eb"
+      url "https://github.com/baneido/jp-pii-detector/releases/download/v0.10.1/jp-pii-detect_darwin_amd64.tar.gz"
+      sha256 "4051595c5e1240b0101cbe7858b4da31915ba9509ac4f016fb064bf2d7320468"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/baneido/jp-pii-detector/releases/download/v0.10.0/jp-pii-detect_linux_arm64.tar.gz"
-      sha256 "74c63b0ec6321219077d4ebe5a9de42745d6793bce066545c92214c8e2e4f24b"
+      url "https://github.com/baneido/jp-pii-detector/releases/download/v0.10.1/jp-pii-detect_linux_arm64.tar.gz"
+      sha256 "14741dcc59ebff5f2622410718ce5ddd85be9dfe0d9c871642957fb1b0aeae03"
     end
     on_intel do
-      url "https://github.com/baneido/jp-pii-detector/releases/download/v0.10.0/jp-pii-detect_linux_amd64.tar.gz"
-      sha256 "bb81bf00d6705342665fc35fe1fdf96acc2919434b90e483796772f767983cfa"
+      url "https://github.com/baneido/jp-pii-detector/releases/download/v0.10.1/jp-pii-detect_linux_amd64.tar.gz"
+      sha256 "8086978f3e8ad083d8d912b5f0e1f62aa470bf607274d11ec6dd34a6b58a88c1"
     end
   end
 
